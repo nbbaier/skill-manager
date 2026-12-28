@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { appState, selectAgent } from '$lib/stores.svelte.js';
+	import { appState, selectAgent } from '#lib/stores.svelte.js';
 
 	const totalSkillCount = $derived(appState.skills.length);
 

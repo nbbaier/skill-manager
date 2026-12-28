@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { appState, getFilteredSkills, getSkillAgents, selectSkill } from '$lib/stores.svelte.js';
+	import { appState, getFilteredSkills, getSkillAgents, selectSkill } from '#lib/stores.svelte.js';
 
 	const filteredSkills = $derived(getFilteredSkills());
 	const showAllSkills = $derived(appState.selectedAgentId === null);

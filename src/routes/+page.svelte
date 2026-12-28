@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import * as Resizable from '$lib/components/ui/resizable/index.js';
-	import AgentSidebar from '$lib/components/AgentSidebar.svelte';
-	import SkillList from '$lib/components/SkillList.svelte';
-	import SkillDetail from '$lib/components/SkillDetail.svelte';
-	import { loadData, listenForChanges } from '$lib/stores.svelte.js';
+	import * as Resizable from '#lib/components/ui/resizable/index.js';
+	import AgentSidebar from '#lib/components/AgentSidebar.svelte';
+	import SkillList from '#lib/components/SkillList.svelte';
+	import SkillDetail from '#lib/components/SkillDetail.svelte';
+	import { loadData, listenForChanges } from '#lib/stores.svelte.js';
 
 	onMount(() => {
 		loadData();

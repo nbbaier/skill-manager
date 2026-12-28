@@ -2,8 +2,8 @@
 	import { invoke } from '@tauri-apps/api/core';
 	import { marked } from 'marked';
 	import DOMPurify from 'dompurify';
-	import { getSelectedSkill, getSkillAgents } from '$lib/stores.svelte.js';
-	import type { FileEntry } from '$lib/types.js';
+	import { getSelectedSkill, getSkillAgents } from '#lib/stores.svelte.js';
+	import type { FileEntry } from '#lib/types.js';
 	import ChevronRight from '@lucide/svelte/icons/chevron-right';
 	import FolderIcon from '@lucide/svelte/icons/folder';
 	import FileIcon from '@lucide/svelte/icons/file';
