@@ -47,7 +47,7 @@
 							{/if}
 							{#if showAllSkills && agents.length > 0}
 								<div class="mt-1 flex flex-wrap gap-1">
-									{#each agents as agentName}
+									{#each agents as agentName (agentName)}
 										<span
 											class="inline-flex items-center rounded-sm bg-secondary px-1.5 py-0.5 text-[10px] font-medium text-secondary-foreground"
 										>

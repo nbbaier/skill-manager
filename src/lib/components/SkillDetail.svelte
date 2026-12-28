@@ -57,7 +57,7 @@
 </script>
 
 {#snippet fileTreeNode(entries: FileEntry[], depth: number)}
-	{#each entries as entry}
+	{#each entries as entry (entry.path)}
 		{#if entry.is_dir}
 			<details class="group" open={depth < 2}>
 				<summary
@@ -134,7 +134,7 @@
 								<td class="px-3 py-2 font-medium text-muted-foreground">Agents</td>
 								<td class="px-3 py-2">
 									<div class="flex flex-wrap gap-1">
-										{#each agents as agentName}
+										{#each agents as agentName (agentName)}
 											<span
 												class="inline-flex items-center rounded-sm bg-secondary px-1.5 py-0.5 text-xs font-medium text-secondary-foreground"
 											>
@@ -151,7 +151,7 @@
 									>
 									<td class="px-3 py-2">
 										<div class="flex flex-wrap gap-1">
-											{#each skill.parsed.frontmatter.compatibility as compat}
+											{#each skill.parsed.frontmatter.compatibility as compat (compat)}
 												<span
 													class="inline-flex items-center rounded-sm bg-secondary px-1.5 py-0.5 text-xs font-medium text-secondary-foreground"
 												>
@@ -169,7 +169,7 @@
 									>
 									<td class="px-3 py-2">
 										<div class="flex flex-wrap gap-1">
-											{#each skill.parsed.frontmatter.allowed_tools as tool}
+											{#each skill.parsed.frontmatter.allowed_tools as tool (tool)}
 												<span
 													class="inline-flex items-center rounded-sm bg-secondary px-1.5 py-0.5 text-xs font-medium text-secondary-foreground"
 												>
@@ -185,7 +185,7 @@
 									<td class="px-3 py-2 font-medium text-muted-foreground">Metadata</td>
 									<td class="px-3 py-2">
 										<div class="space-y-1">
-											{#each metadataEntries as [key, value]}
+											{#each metadataEntries as [key, value] (key)}
 												<div class="text-xs">
 													<span class="font-medium">{key}:</span>
 													<span class="font-mono text-muted-foreground">
@@ -210,7 +210,9 @@
 						<div
 							class="prose prose-sm dark:prose-invert max-w-none rounded-md border border-border p-4"
 						>
-							{@html renderedBody}
+							<!-- renderedBody is sanitized with DOMPurify before rendering -->
+						<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+						{@html renderedBody}
 						</div>
 					</div>
 				{/if}
