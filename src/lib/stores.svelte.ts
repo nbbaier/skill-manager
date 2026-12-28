@@ -39,10 +39,7 @@ async function refreshSkills() {
 		appState.skills = skills;
 
 		// Clear selected skill if it no longer exists
-		if (
-			appState.selectedSkillPath &&
-			!skills.some((s) => s.path === appState.selectedSkillPath)
-		) {
+		if (appState.selectedSkillPath && !skills.some((s) => s.path === appState.selectedSkillPath)) {
 			appState.selectedSkillPath = null;
 		}
 	} catch (e) {

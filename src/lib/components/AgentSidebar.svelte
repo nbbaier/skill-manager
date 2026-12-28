@@ -16,7 +16,10 @@
 		<ul class="py-1">
 			<li>
 				<button
-					class="flex w-full items-center justify-between px-4 py-2 text-left text-sm transition-colors hover:bg-accent {appState.selectedAgentId === null ? 'bg-accent font-medium' : ''}"
+					class="flex w-full items-center justify-between px-4 py-2 text-left text-sm transition-colors hover:bg-accent {appState.selectedAgentId ===
+					null
+						? 'bg-accent font-medium'
+						: ''}"
 					onclick={() => selectAgent(null)}
 				>
 					<span>All Skills</span>
@@ -28,7 +31,10 @@
 				{@const count = skillCountForAgent(agent.id)}
 				<li>
 					<button
-						class="flex w-full items-center justify-between px-4 py-2 text-left text-sm transition-colors hover:bg-accent {appState.selectedAgentId === agent.id ? 'bg-accent font-medium' : ''}"
+						class="flex w-full items-center justify-between px-4 py-2 text-left text-sm transition-colors hover:bg-accent {appState.selectedAgentId ===
+						agent.id
+							? 'bg-accent font-medium'
+							: ''}"
 						onclick={() => selectAgent(agent.id)}
 					>
 						<span>{agent.name}</span>

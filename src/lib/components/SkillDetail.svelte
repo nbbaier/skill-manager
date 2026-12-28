@@ -64,9 +64,7 @@
 					class="flex cursor-pointer items-center gap-1 rounded px-1 py-0.5 text-xs hover:bg-muted"
 					style="padding-left: {depth * 12 + 4}px"
 				>
-					<ChevronRight
-						class="h-3 w-3 shrink-0 transition-transform group-open:rotate-90"
-					/>
+					<ChevronRight class="h-3 w-3 shrink-0 transition-transform group-open:rotate-90" />
 					<FolderIcon class="h-3.5 w-3.5 shrink-0 text-muted-foreground" />
 					<span class="truncate">{entry.name}</span>
 				</summary>
@@ -125,9 +123,7 @@
 							{#if skill.is_symlink && skill.canonical_path}
 								<tr class="border-b border-border">
 									<td class="px-3 py-2 font-medium text-muted-foreground">Symlink</td>
-									<td class="px-3 py-2 font-mono text-xs break-all"
-										>{skill.canonical_path}</td
-									>
+									<td class="px-3 py-2 font-mono text-xs break-all">{skill.canonical_path}</td>
 								</tr>
 							{/if}
 							<tr class="border-b border-border">
@@ -146,9 +142,7 @@
 							</tr>
 							{#if skill.parsed.frontmatter.compatibility}
 								<tr class="border-b border-border">
-									<td class="px-3 py-2 font-medium text-muted-foreground"
-										>Compatibility</td
-									>
+									<td class="px-3 py-2 font-medium text-muted-foreground">Compatibility</td>
 									<td class="px-3 py-2">
 										<div class="flex flex-wrap gap-1">
 											{#each skill.parsed.frontmatter.compatibility as compat (compat)}
@@ -164,9 +158,7 @@
 							{/if}
 							{#if skill.parsed.frontmatter.allowed_tools}
 								<tr class="border-b border-border">
-									<td class="px-3 py-2 font-medium text-muted-foreground"
-										>Allowed Tools</td
-									>
+									<td class="px-3 py-2 font-medium text-muted-foreground">Allowed Tools</td>
 									<td class="px-3 py-2">
 										<div class="flex flex-wrap gap-1">
 											{#each skill.parsed.frontmatter.allowed_tools as tool (tool)}
@@ -189,9 +181,7 @@
 												<div class="text-xs">
 													<span class="font-medium">{key}:</span>
 													<span class="font-mono text-muted-foreground">
-														{typeof value === 'object'
-															? JSON.stringify(value)
-															: String(value)}
+														{typeof value === 'object' ? JSON.stringify(value) : String(value)}
 													</span>
 												</div>
 											{/each}
@@ -211,8 +201,8 @@
 							class="prose prose-sm dark:prose-invert max-w-none rounded-md border border-border p-4"
 						>
 							<!-- renderedBody is sanitized with DOMPurify before rendering -->
-						<!-- eslint-disable-next-line svelte/no-at-html-tags -->
-						{@html renderedBody}
+							<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+							{@html renderedBody}
 						</div>
 					</div>
 				{/if}

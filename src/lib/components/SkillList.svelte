@@ -34,7 +34,10 @@
 					{@const agents = showAllSkills ? getSkillAgents(skill) : []}
 					<li>
 						<button
-							class="w-full px-4 py-2.5 text-left transition-colors hover:bg-accent {appState.selectedSkillPath === skill.path ? 'bg-accent' : ''}"
+							class="w-full px-4 py-2.5 text-left transition-colors hover:bg-accent {appState.selectedSkillPath ===
+							skill.path
+								? 'bg-accent'
+								: ''}"
 							onclick={() => selectSkill(skill.path)}
 						>
 							<div class="text-sm font-medium">
